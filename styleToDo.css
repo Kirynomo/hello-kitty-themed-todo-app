@@ -1,0 +1,171 @@
+body {
+  background-color: rgb(253, 207, 250);
+  margin: 0;
+  padding: 0;
+}
+
+.header {
+  background-color: rgb(155, 93, 224);
+  height: 150px;
+  display: flex;
+  justify-content: space-between;
+  position: sticky;
+  align-items: center;
+  margin-bottom: 140px;
+}
+
+.logo {
+  display: flex;
+  font-size: 50px;
+  font-family: UnifrakturMaguntia;
+  color: rgb(253, 207, 250);
+  margin-left: 100px;
+  width: 270px;
+}
+
+.logo:hover {
+  font-size: 50px;
+  font-family: UnifrakturMaguntia;
+  color: rgb(215, 143, 238);
+  margin-left: 100px;
+  width: 270px; 
+}
+
+a {
+  display: flex; 
+  font-size: 50px;
+  color: rgb(253, 207, 250);
+  font-family: UnifrakturMaguntia;
+  text-decoration: none;
+}
+
+a:hover {
+  color: rgb(215, 143, 238);
+  font-size: 50px;
+  font-family: UnifrakturMaguntia;
+  text-decoration: none;
+} 
+
+.nav {
+  margin-right: 100px;
+}
+
+.pics {
+  display: flex;
+  height: 400px;
+  width: auto;
+  border-radius: 70px;
+  border: 3px solid pink;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+  gap: 80px;
+  margin-bottom: 100px;
+}
+
+.main-box {
+  background-color: rgb(255, 144, 187);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  justify-items: center;
+  border-radius: 80px;
+  padding: 50px;
+  gap: 35px;
+  border: 2px solid lightblue;
+}
+
+.add-button {
+  height: 40px;
+  width: 100px;
+  background-color: rgb(215, 143, 238);
+  font-size: 20px;
+  font-family: Poppins;
+  border: 1px solid rgb(255, 143, 183);
+  border-radius: 70px;
+  color: white;
+}
+
+.add-button:hover {
+  height: 40px;
+  width: 100px;
+  background-color: rgb(226, 182, 241);
+  font-size: 20px;
+  font-family: Poppins;
+  border: 1px solid rgb(215, 143, 238);
+  border-radius: 70px;
+  color: white;  
+  border: 1px solid white;
+}
+
+.input-task {
+  height: 40px;
+  width: 280px;
+  font-family: Poppins;
+  font-size: 17px;
+  border-radius: 70px;
+  border: 3px solid lightblue;
+  padding-left: 20px;
+}
+
+.input-task:focus {
+  outline: none;
+}
+
+.input-task-and-button {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+}
+
+.tasks-container {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.display-task {
+  display: flex;
+  flex-direction: row;
+  gap: 160px;
+}
+
+.delete-button {
+  display: flex;
+  width: 90px;
+  background-color: rgb(215, 143, 238);
+  font-size: 20px;
+  font-family: Poppins;
+  border: 1px solid rgb(255, 143, 183);
+  border-radius: 70px;
+  color: white;
+  justify-content: center;
+  align-items: center;
+}
+
+.delete-button:hover {
+  display: flex;
+  width: 90px;
+  background-color: rgb(232, 183, 249);
+  font-size: 20px;
+  font-family: Poppins;
+  border: 1px solid white;
+  border-radius: 70px;
+  color: white;
+  justify-content: center;
+  align-items: center;  
+}
+
+.task-name {
+  display: flex;
+  width: auto;
+  align-items: center;
+  justify-content: center;
+  margin-right: auto;
+}

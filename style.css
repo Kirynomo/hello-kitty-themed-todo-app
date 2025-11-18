@@ -1,0 +1,106 @@
+body {
+  background-color: rgb(253, 207, 250);
+  margin: 0;
+  padding: 0;
+}
+
+.header {
+  background-color: rgb(155, 93, 224);
+  height: 150px;
+  display: flex;
+  justify-content: space-between;
+  position: sticky;
+  align-items: center;
+  margin-bottom: 90px;
+}
+
+.logo {
+  /* display: flex; */
+  font-size: 50px;
+  font-family: UnifrakturMaguntia;
+  color: rgb(253, 207, 250);
+  margin-left: 100px;
+  width: 270px;
+}
+
+.logo:hover {
+  font-size: 50px;
+  font-family: UnifrakturMaguntia;
+  color: rgb(215, 143, 238);
+  margin-left: 100px;
+  width: 270px; 
+}
+
+a {
+  display: flex;
+  font-size: 40px;
+  color: rgb(253, 207, 250);
+  font-family: UnifrakturMaguntia;
+  text-decoration: none;
+}
+
+a:hover {
+  color: rgb(215, 143, 238);
+  font-size: 40px;
+  font-family: UnifrakturMaguntia;
+  text-decoration: none;
+}
+.nav {
+  margin-right: 100px;
+}
+
+img {
+  border-radius: 200px;
+  height: 400px;
+  width: 400px;
+  margin-right: 80px;
+}
+
+p {
+  font-family: Poppins;
+  font-size: 20px;
+  color: rgb(155, 93, 224);
+}
+
+.content {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  margin-left: 200px;
+  margin-right: 200px;
+  margin-bottom: 40px;
+}
+
+.intro {
+  justify-content: center;
+  align-items: center;
+}
+
+.button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+button {
+  height: 90px;
+  width: 200px;
+  background-color: rgb(255, 143, 183);
+  font-size: 26px;
+  font-family: UnifrakturMaguntia;
+  border: 1px solid rgb(255, 143, 183);
+  border-radius: 20px;
+  color: white;
+  margin-bottom: 70px;
+}
+
+button:hover {
+  height: 90px;
+  width: 200px;
+  background-color: rgb(253, 175, 202);
+  font-size: 26px;
+  font-family: UnifrakturMaguntia;
+  border: 1px solid rgb(255, 143, 183);
+  border-radius: 20px;
+}
